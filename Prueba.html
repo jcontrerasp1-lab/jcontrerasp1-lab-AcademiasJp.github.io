@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia JP</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div id="contenido" style="margin-left: 320px; padding: 20px;">
+        <!-- Contenido de Inicio (por defecto) -->
+        <div id="inicio-content" class="content-section">
+            <h1 style="font-size: 4rem; font-weight: bold; color: #000000; text-align: center;">Academia JP</h1>
+            <p style="font-size: 24px;">Hola, en esta página encontrarás la posibilidad de estudiar temas de distintas áreas como matemáticas, comunicación y tecnologías.</p>
+            <br>
+            <p style="font-size: 24px;">Al final de cada curso tendrás un apartado donde podrás poner a prueba tus conocimientos adquiridos durante el curso.</p>
+        </div>
+
+        <!-- Contenido de Comunicación (oculto por defecto) -->
+        <div id="comunicacion-content" class="content-section" style="display: none;">
+            <h1 style="font-size: 3rem; font-weight: bold; color: #000000; text-align: center;">Academia JP</h1>
+            <p style="font-size: 24px; text-align: justify;">
+                Los signos de puntuación responden a la necesidad que se tiene en la comunicación de ordenar las ideas de 
+                acuerdo a su valor, es decir, permiten jerarquizar el texto e influir de forma decisiva en el ritmo narrativo, 
+                además de aportar claridad al mismo eliminando ambigüedades o malentendidos cuando aparecen mal colocados.
+            </p>
+            <br>
+            <h2 style="font-size: 32px;">El punto (.)</h2>
+            <p style="font-size: 24px; text-align: justify;">
+                Se utiliza para señalar una pausa larga que marca el final de una frase. 
+                Después de punto, salvo en el caso del utilizado en las abreviaturas, se utiliza mayúscula.
+                Se distinguen:
+            </p>
+            <br>
+            <h3 style="font-size: 26px;">Punto y seguido</h3>
+            <p style="font-size: 24px; text-align: justify;">
+                Separa enunciados dentro del mismo párrafo. Después de un punto y seguido se continúa escribiendo en la misma 
+                línea y, en el caso de que esté al final de renglón, se continúa en el siguiente sin dejar margen o sangrar 
+                el texto.
+            </p>
+            <br>
+            <h3 style="font-size: 30px;">Punto y aparte</h3>
+            <p style="font-size: 24px; text-align: justify;">
+                Separa dos párrafos distintos que desarrollan contenidos o ideas diferentes dentro de una misma línea de 
+                razonamiento o de la unidad del texto.
+
+                Después de punto y aparte se debe cambiar de línea y comenzar a escribir después de dejar un margen o 
+                sangrado a la izquierda, mayor que el de resto de las líneas que componen el párrafo.
+
+                Cuando se trata de distintos aspectos de un mismo asunto o idea la elección entre el punto y seguido y 
+                el punto y aparte es subjetiva.
+            </p>
+            <br>
+            <h3 style="font-size: 30px;">Punto final</h3>
+            <p style="font-size: 24px; text-align: justify;">
+                Es el que cierra el texto, ya sea al final de un apartado o el texto en su totalidad.
+            </p>
+            <br>
+            <h2 style="font-size: 32px;">La coma (,)</h2>
+            <p style="font-size: 24px; text-align: justify;">
+                Representa una pausa breve que se hace al hablar y sirve también para organizar sintácticamente la frase.
+            </p>
+            <br>
+        </div>
+
+        <!-- Se pueden agregar más secciones de contenido aquí -->
+    </div>
+
+    <nav class="nav">
+        <ul class="list">
+            <a href="index.html" id="Isecion" style="color: rgb(255, 250, 250); text-decoration: none; text-align: center; display: block; font-weight: bold; font-size: 18px;">Inicio de Sesión</a>            
+            <li class="list_item">
+                <div class="lista_button" id="inicio-btn">
+                    <img src="assets/ho.png" class="list_img">
+                    <a href="#" class="nav_link">Inicio</a>
+                </div>
+            </li>
+
+            <li class="list_item">
+                <div class="lista_button" id="Matematicas-btn">
+                    <img src="assets/cal.png" class="list_img">
+                    <a href="#" class="nav_link">Matematicas</a>
+                </div>
+            </li>
+
+            <li class="list_item">
+                <div class="lista_button" id="Comunicacion-btn">
+                    <img src="assets/book.png" class="list_img">
+                    <a href="#" class="nav_link">Comunicacion</a>
+                </div>
+            </li>
+
+            <li class="list_item">
+                <div class="lista_button" id="Tecnologia-btn">
+                    <img src="assets/windows.png" class="list_img">
+                    <a href="#" class="nav_link">Tecnologia</a>
+                </div>
+            </li>
+
+            <li class="list_item list_item--click">
+                <div class="lista_button lista_button--click">
+                    <img src="assets/trofe.png" class="list_img">
+                    <a href="#" class="nav_link">Pruebas</a>
+                    <img src="assets/der.png" class="list_arrow">
+                </div>
+                <ul class="list_show">
+                    <li class="list_inside">
+                        <a href="#" class="nav_link nav_link--inside" data-video="Prueba1">Matematicas</a>
+                    </li>
+                    <li class="list_inside">
+                        <a href="#" class="nav_link nav_link--inside" data-video="Prueba2">Comunicacion</a>
+                    </li>
+                    <li class="list_inside">
+                        <a href="#" class="nav_link nav_link--inside" data-video="Prueba2">Tecnologia</a>
+                    </li>
+                </ul>
+            </li>
+            <a href="#" id="Csecion" style="color: #ffffff; text-decoration: none; text-align: center; display: none; font-size: 14px; margin-top: 5px; cursor: pointer;">Cerrar Sesión</a>
+        </ul>
+    </nav>
+    
+    <script>
+        // Función para cambiar entre secciones de contenido
+        function mostrarSeccion(idSeccion) {
+            // Ocultar todas las secciones
+            const secciones = document.querySelectorAll('.content-section');
+            secciones.forEach(seccion => {
+                seccion.style.display = 'none';
+            });
+            
+            // Mostrar la sección seleccionada
+            const seccionActiva = document.getElementById(idSeccion);
+            if (seccionActiva) {
+                seccionActiva.style.display = 'block';
+            }
+        }
+
+        // Event listeners para los botones del menú
+        document.addEventListener('DOMContentLoaded', function() {
+            // Botón Inicio
+            document.getElementById('inicio-btn').addEventListener('click', function() {
+                mostrarSeccion('inicio-content');
+            });
+            
+            // Botón Comunicación
+            document.getElementById('Comunicacion-btn').addEventListener('click', function() {
+                mostrarSeccion('comunicacion-content');
+            });
+            
+            // Aquí puedes agregar más listeners para Matemáticas, Tecnología, etc.
+            // cuando crees esas secciones de contenido
+        });
+    </script>
+</body>
+</html>
